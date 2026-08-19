@@ -27,6 +27,14 @@ function _catppuccin_tide_palette -a variant
             set -g _ctp_pink ea76cb
             set -g _ctp_rosewater dc8a78
             set -g _ctp_maroon e64553
+            set -g _ctp_flamingo dd7878
+            set -g _ctp_subtext1 5c5f77
+            set -g _ctp_subtext0 6c6f85
+            set -g _ctp_overlay0 9ca0b0
+            set -g _ctp_surface2 acb0be
+            set -g _ctp_surface0 ccd0da
+            set -g _ctp_mantle e6e9ef
+            set -g _ctp_crust dce0e8
         case frappe
             set -g _ctp_text c6d0f5
             set -g _ctp_base 303446
@@ -46,6 +54,14 @@ function _catppuccin_tide_palette -a variant
             set -g _ctp_pink f4b8e4
             set -g _ctp_rosewater f2d5cf
             set -g _ctp_maroon ea999c
+            set -g _ctp_flamingo eebebe
+            set -g _ctp_subtext1 b5bfe2
+            set -g _ctp_subtext0 a5adce
+            set -g _ctp_overlay0 737994
+            set -g _ctp_surface2 626880
+            set -g _ctp_surface0 414559
+            set -g _ctp_mantle 292c3c
+            set -g _ctp_crust 232634
         case macchiato
             set -g _ctp_text cad3f5
             set -g _ctp_base 24273a
@@ -65,6 +81,14 @@ function _catppuccin_tide_palette -a variant
             set -g _ctp_pink f5bde6
             set -g _ctp_rosewater f4dbd6
             set -g _ctp_maroon ee99a0
+            set -g _ctp_flamingo f0c6c6
+            set -g _ctp_subtext1 b8c0e0
+            set -g _ctp_subtext0 a5adcb
+            set -g _ctp_overlay0 6e738d
+            set -g _ctp_surface2 5b6078
+            set -g _ctp_surface0 363a4f
+            set -g _ctp_mantle 1e2030
+            set -g _ctp_crust 181926
         case mocha
             set -g _ctp_text cdd6f4
             set -g _ctp_base 1e1e2e
@@ -84,6 +108,14 @@ function _catppuccin_tide_palette -a variant
             set -g _ctp_pink f5c2e7
             set -g _ctp_rosewater f5e0dc
             set -g _ctp_maroon eba0ac
+            set -g _ctp_flamingo f2cdcd
+            set -g _ctp_subtext1 bac2de
+            set -g _ctp_subtext0 a6adc8
+            set -g _ctp_overlay0 6c7086
+            set -g _ctp_surface2 585b70
+            set -g _ctp_surface0 313244
+            set -g _ctp_mantle 181825
+            set -g _ctp_crust 11111b
         case '*'
             set -g _ctp_text cdd6f4
             set -g _ctp_base 1e1e2e
@@ -103,6 +135,14 @@ function _catppuccin_tide_palette -a variant
             set -g _ctp_pink f5c2e7
             set -g _ctp_rosewater f5e0dc
             set -g _ctp_maroon eba0ac
+            set -g _ctp_flamingo f2cdcd
+            set -g _ctp_subtext1 bac2de
+            set -g _ctp_subtext0 a6adc8
+            set -g _ctp_overlay0 6c7086
+            set -g _ctp_surface2 585b70
+            set -g _ctp_surface0 313244
+            set -g _ctp_mantle 181825
+            set -g _ctp_crust 11111b
     end
 end
 
