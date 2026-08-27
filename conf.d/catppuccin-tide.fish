@@ -260,7 +260,6 @@ end
 
 function _catppuccin_tide_apply_rainbow -a variant
     set -l fg $_ctp_base
-    test "$variant" = latte && set fg $_ctp_text
     set -l bg_map \
         tide_aws_bg_color $tide_aws_color \
         tide_bun_bg_color $tide_bun_color \
