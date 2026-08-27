@@ -1,5 +1,8 @@
 # Catppuccin Tide
 
+> [!NOTE] this is a fork of jocelynthode/catppuccin-tide to fix
+> two issues I have, for which there are pending pull request.
+
 Catppuccin theme flavors for the Tide prompt in fish. Trying to still close to the original colors.
 
 ## Install
